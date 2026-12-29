@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة airoh للغة APL
 
 مكتبة airoh للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `airoh`.
